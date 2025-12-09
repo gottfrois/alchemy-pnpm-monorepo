@@ -9,14 +9,10 @@
     "check": "tsc --noEmit"
   },
   "exports": {
-    "./alchemy": {
-      "bun": "./alchemy.run.ts",
-      "import": "./lib/alchemy.run.js",
-      "types": "./alchemy.run.ts"
-    }
+    "./alchemy": "./alchemy.run.ts"
   },
   "dependencies": {
-    "alchemy": "catalog:"
+    "alchemy": "https://pkg.pr.new/alchemy-run/alchemy@1249"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20251209.0",
