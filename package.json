@@ -9,19 +9,7 @@
     "link:alchemy": "cd ../alchemy && bun tsc -b && bun link && cd ../example-monorepo && bun i && cp .env.example .env"
   },
   "type": "module",
-  "packageManager": "bun@1.2.21",
-  "workspaces": {
-    "packages": [
-      "apps/*"
-    ],
-    "catalog": {
-      "alchemy": "^0.80.1",
-      "@cloudflare/workers-types": "^4.20250805.0",
-      "@cloudflare/vite-plugin": "^1.13.14",
-      "vite": "^7.1.9",
-      "typescript": "^5.8.3"
-    }
-  },
+  "packageManager": "pnpm@10.14.0+sha512.ad27a79641b49c3e481a16a805baa71817a04bbe06a38d17e60e2eaee83f6a146c6a688125f5792e48dd5ba30e7da52a5cda4c3992b9ccf333f9ce223af84748",
   "devDependencies": {
     "alchemy": "catalog:",
     "turbo": "^2.5.6"
